@@ -2,8 +2,8 @@
 import streamlit as st
 import requests
 
-API_URL="https://fake-news-detection-system-production-bbe5.up.railway.app/predict"
-API_HOME="https://fake-news-production.up.railway.app"
+API_HOME = "https://fake-news-detection-system-production-bbe5.up.railway.app"
+API_URL = "https://fake-news-detection-system-production-bbe5.up.railway.app/predict"
 
 st.set_page_config(page_title="Fake News Detection",page_icon="📰",layout="wide")
 
